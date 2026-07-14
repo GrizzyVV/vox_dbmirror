@@ -1,0 +1,11 @@
+{
+  "version": "0.1.0",
+  "server": [
+    "server/config.lua",
+    "server/lib.lua",
+    "server/store.lua",
+    "server/detect.lua",
+    "server/mirror.lua",
+    "server/main.lua"
+  ]
+}

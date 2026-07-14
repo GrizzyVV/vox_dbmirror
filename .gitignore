@@ -1,0 +1,15 @@
+# Internal / local-only — never publish
+CLAUDE.md
+dev/
+design/
+SHOWOFF_POST.md
+
+# Local dev config with real credentials (keep the placeholder config.lua tracked)
+*.local.lua
+config.local.lua
+.env
+.env.*
+
+# OS / editor cruft
+.DS_Store
+Thumbs.db
